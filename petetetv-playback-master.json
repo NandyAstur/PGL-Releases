@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedUtc": "2026-11-28T20:53:44.2682451Z",
+  "updatedUtc": "2026-11-28T21:57:12.2918345Z",
   "routes": {
     "tdt:8 La Marina TV:487813471": {
       "status": "available",
@@ -122,7 +122,7 @@
       "status": "available",
       "pc": {
         "status": "available",
-        "url": "https://atres-live.atresmedia.com/63b9db89679bde13d9d140dbbae2dbef701f9129_ES_1795866283_1795895023/hlsts/live/lasexta_usp/lasexta_usp.isml/playlist.m3u8",
+        "url": "https://atres-live.atresmedia.com/c8bcc9a780828177c3cbb766a993d873ebb0e09b_ES_1795901093_1795929833/hlsts/live/lasexta_usp/lasexta_usp.isml/playlist.m3u8",
         "route": "Directa",
         "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
         "referrer": "https://www.atresplayer.com/",
@@ -132,7 +132,7 @@
         ],
         "readyMs": null,
         "stableMs": 2500,
-        "validatedUtc": "2026-11-28T11:43:56.1241147Z",
+        "validatedUtc": "2026-11-28T21:24:05.8714349Z",
         "validatedBy": "windows"
       }
     },
