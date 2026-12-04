@@ -1,1 +1,18 @@
-{"addons":{"{6f4d8c2e-9a4b-4d87-b0d1-5b7a6e2c1f90}":{"updates":[{"version":"1.0.35","update_link":"https://raw.githubusercontent.com/NandyAstur/PGL-Releases/main/thunderbird/When-Afternoon-Falls-Asleep-1.0.35.xpi","update_hash":"sha256:ef9d58882cff7afd8b2d4ebb20fd61631424b12c12453b8a5201ed04e890f171","applications":{"gecko":{"strict_min_version":"128.0"}}}]}}}
+{
+  "addons": {
+    "{6f4d8c2e-9a4b-4d87-b0d1-5b7a6e2c1f90}": {
+      "updates": [
+        {
+          "version": "1.0.36",
+          "update_link": "https://raw.githubusercontent.com/NandyAstur/PGL-Releases/main/thunderbird/When-Afternoon-Falls-Asleep-1.0.36.xpi",
+          "update_hash": "sha256:E2D9DF03432DA763C8ACC1DFE7E1A21F2F31E0A62465CC943F50801BC7796FC4",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
