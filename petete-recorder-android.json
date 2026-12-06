@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "platform": "android",
+  "channel": "stable",
+  "published": false,
+  "versionName": "1.13.13",
+  "versionCode": 11313,
+  "tag": "petete-recorder-android-v1.13.13-code11313",
+  "asset": "PeteteRecorder-Android.apk",
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/petete-recorder-android-v1.13.13-code11313/PeteteRecorder-Android.apk",
+  "sha256": "333e6a99122b902bfefd89ff9d8a6b7277777d14a1076e209475a01029ca981a",
+  "releaseNotes": "Petete Recorder para Android 1.13.13. Incluye el aviso de uso responsable y mejoras de presentación."
+}
