@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "android",
   "channel": "stable",
-  "published": false,
+  "published": true,
   "versionName": "1.13.13",
   "versionCode": 11313,
   "tag": "petete-recorder-android-v1.13.13-code11313",
