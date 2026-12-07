@@ -4,14 +4,14 @@
     "channel":  "stable",
     "published":  true,
     "versionName":  "0.7.8",
-    "versionCode":  7008055,
-    "visibleCode":  55,
-    "tag":  "android-v0.7.8-code55",
+    "versionCode":  7008056,
+    "visibleCode":  56,
+    "tag":  "android-v0.7.8-code56",
     "asset":  "Petete-Radio-Android.apk",
     "sha256Asset":  "Petete-Radio-Android.apk.sha256",
-    "downloadUrl":  "https://github.com/NandyAstur/PGL-Releases/releases/download/android-v0.7.8-code55/Petete-Radio-Android.apk",
-    "sha256Url":  "https://github.com/NandyAstur/PGL-Releases/releases/download/android-v0.7.8-code55/Petete-Radio-Android.apk.sha256",
-    "sha256":  "c23363cb06118e07ffa3a5cb7f9aa84a40d34ffea129b8e37678a40b2381ad25",
-    "sourceCommit":  "528a078b4927aa9be11f50a0247aab48e10c7bc2",
-    "releaseNotes":  "Petete Radio Android 0.7.8 c55"
+    "downloadUrl":  "https://github.com/NandyAstur/PGL-Releases/releases/download/android-v0.7.8-code56/Petete-Radio-Android.apk",
+    "sha256Url":  "https://github.com/NandyAstur/PGL-Releases/releases/download/android-v0.7.8-code56/Petete-Radio-Android.apk.sha256",
+    "sha256":  "641f50892f8001ffc5d9bba710922c37f0747f37fa0fde592bee022ec9aefdcf",
+    "sourceCommit":  "db39ae6ebe8d3dadbe9cb1e00275dcbe3fa03117",
+    "releaseNotes":  "Petete Radio Android 0.7.8 c56"
 }
