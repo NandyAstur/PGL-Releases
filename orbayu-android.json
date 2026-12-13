@@ -3,11 +3,11 @@
   "platform": "android",
   "channel": "orbayu-stable",
   "published": true,
-  "versionName": "0.1.39",
-  "versionCode": 39,
+  "versionName": "0.1.40",
+  "versionCode": 40,
   "minVersionCode": 1,
-  "tag": "orbayu-android-v0.1.39-code39",
+  "tag": "orbayu-android-v0.1.40-code40",
   "asset": "Orbayu-Android.apk",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.39-code39/Orbayu-Android.apk",
-  "sha256": "0507274bc8d93f709a8c71246016e471bc813fe4b6d05fffebe96a7501fc52cd"
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.40-code40/Orbayu-Android.apk",
+  "sha256": "a1a4d381aabcea26012d016353c4950c0ed3ba48d4840c4112b50f31ee1db97d"
 }
