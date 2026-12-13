@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "platform": "android",
+  "channel": "orbayu-stable",
+  "published": true,
+  "versionName": "0.1.35",
+  "versionCode": 35,
+  "minVersionCode": 1,
+  "tag": "orbayu-android-v0.1.35-code35",
+  "asset": "Orbayu-Android.apk",
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.35-code35/Orbayu-Android.apk",
+  "sha256": "5ba87a237e00d6a978e2b7f627d3dc47432eeeed5e1664032ffaf45aae499e65"
+}
