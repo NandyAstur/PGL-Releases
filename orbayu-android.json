@@ -3,12 +3,12 @@
   "platform": "android",
   "channel": "orbayu-stable",
   "published": true,
-  "versionName": "0.1.57",
-  "versionCode": 57,
+  "versionName": "0.1.58",
+  "versionCode": 58,
   "minVersionCode": 1,
-  "tag": "orbayu-android-v0.1.57-code57",
+  "tag": "orbayu-android-v0.1.58-code58",
   "asset": "Orbayu-Android.apk",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.57-code57/Orbayu-Android.apk",
-  "sha256": "4e079ac5f6868e460bee925b3237a8f6bb0db5dc1c9814bb1b7638c485cb48d6",
-  "manifestSignature": "PvZSYlixQhNbseX+uErSkXm6Sd7engQ1dyreydulf5yctPpVO0Ry+TNcw0ixX7015xRxXlvyYEhsAbhIjAfnFSeDL8pT18uAbqowppn5u/H/OYn9qsSEvR+n8JW82pwlBHmfgR2B4JQ+ly9priQsd628iP3DP71bices/nBd7U0ktito8rXB8vuntFSsebLGyRnQ3DWX/OHE70E15Jd4lM1Wr5ru9vWDDtEP47+TxRavW4jOd73Tdacmf4aLBnt5+z5ydlEqX4z/+nQJyhVHTcuzYGM3eLZ2BQBN47k2KM3eVWG+fc1p+OL4oqCz7z4cpqdthQwC7qpoCz50DEJQxA=="
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.58-code58/Orbayu-Android.apk",
+  "sha256": "97f419d562b8d0784945d9374cca0ff0e09d34f06a513785f0850f8833b2f21e",
+  "manifestSignature": "wMYadczBqeXuByMtKQPovxdyWRhyaYlJuWUb64RVhzOUWzMuhWfml3yJIO5QFnfFzUdLhA+95FaRk3K0HS9mbsYTkwaqGZnUZOekWVD1Jmwcx6s8KTnly2U4ybh9+4q1pasFyJBKAqSd42lAL8AgBs2Ec6QxFjQcm25f5HGelRw885tVTR2lnkhPJMiSnPW5E8wpb+/mEIzDCWDiDtyIlFrNmL3fSj8RIupzLXJc+bL8XI6HAKlkZLl7LEfRHvHzDclOlXiu9udtU68/lLn3qMeP0D/zfySIsntCS8C8IM5WbTP2pI+yGSCSOBfYaNgRtuuUd1eyV9LjEc7dfSSNxg=="
 }
