@@ -1,14 +1,1 @@
-{
-  "schemaVersion": 2,
-  "platform": "android",
-  "channel": "orbayu-stable",
-  "published": true,
-  "versionName": "0.1.68",
-  "versionCode": 68,
-  "minVersionCode": 1,
-  "tag": "orbayu-android-v0.1.68-code68",
-  "asset": "Orbayu-Android.apk",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.68-code68/Orbayu-Android.apk",
-  "sha256": "230607c265d538b885d7d1d9f4a5346fc684d3141cee305dfb717539cb7461f7",
-  "manifestSignature": "Jd9krWzw9S52ZUkZfmJgoQS7a99+h2cyw9x/KfYvk4kOaCu46raeNGCgydaVCUZrcuzAa2EV+g4Ms4eLFTA2XWzI+SAgyqf4eDZTfJw/tBezgpXaskyDVCjy6BZW+RdpRDyfTcF/isFCzJ31l75g/g1UjvhsX/bzyVBHYlfpO4nWPsMxQxWHuK90oCpCGgGkZxrFIPcY/yNWsZUN+zRs/5FN3SZ/2fUnhd72W0zzQGpoa2vZHvwq9f12uYZ6YBzJgSl7x3zf2FAXnN3DVoFAbiAhYDS2ZhO0nrlkWhWPIeAEfKqlcL+EhlMJ6bnOgAVWoNRICIk+/7/vh0k3TaeVhw=="
-}
+{"schemaVersion":2,"platform":"android","channel":"orbayu-stable","published":true,"versionName":"0.1.69","versionCode":69,"minVersionCode":1,"tag":"orbayu-android-v0.1.69-code69","asset":"Orbayu-Android.apk","downloadUrl":"https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.69-code69/Orbayu-Android.apk","sha256":"d78396ad5f168298f2210aae775da65f42186f07c9e78f46dce53edb9a24426c","manifestSignature":"ozZFRy2JObcyOA0V7fXLEfEj8Qu1TKl/euhC2fBMDZ0Z6DGy8C3nvs9SJ/aClGerXMXzq1ZIjN2zo+91CdRAm8pPovpzEYV9092Ry+Zu4O55YpO8wkZ7D1Ogu9oI8IrhdO1a0Z5IZiGFRZYD6upIRkyl96nWiV9md5+M4/jmCfii36/5b0kEYcifq2GzlQFf6ikmHVSlCy+kDyUkdytOBINFB6u0dKpw52mmv6C30+ieK8gaWYeV5zHlLht5NKN4XTR9a3gcf9ySndVB/ypW/rfVAtkJmNipOPqytGDO6w9F9wDZP9ZYSaSanA/1Rw0GXcP/sepa+ZNb7rXxgZV2sA=="}
