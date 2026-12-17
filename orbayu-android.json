@@ -1,1 +1,14 @@
-{"schemaVersion":2,"platform":"android","channel":"orbayu-stable","published":true,"versionName":"0.1.84","versionCode":84,"minVersionCode":1,"tag":"orbayu-android-v0.1.84-code84","asset":"Orbayu-Android.apk","downloadUrl":"https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.84-code84/Orbayu-Android.apk","sha256":"92cccbe15d77123ac4cb3546014209f36e07a65f6e92e7c303ee77025e18990d","manifestSignature":"rtXlr0e2YH71RGq+rDvQ9jrzyWtcQVjt9+qt0di0C2vuQi78BOTvfyEWUKow66ahizCr9ONOUPnWc7FF+wfy5Wu9nPF1DSR3GbTBMQDPqQD0UAck7C7GO3PobbyLMDtLyBuWAu6UcTu3mUZkRLHuIqpoCISxUQ249Ff7p6JRJnsFS8qU1edXWKM/Hgch2I7POu/zfA72oxKMAgCWU9jXf2z6gdVm6H2d5S39fFxb91cpA3fYZlpD6/Rj82+8j4wv3IxcG9IH/uqpQbYvTgGyzK7jGT3h2WuSOOXrxGxQLuK9QOcDN1sRfPKlvDBVGt6KMnJWQzq0P0osj2LFiM5DHA=="}
+{
+  "schemaVersion": 2,
+  "platform": "android",
+  "channel": "orbayu-stable",
+  "published": true,
+  "versionName": "0.1.85",
+  "versionCode": 85,
+  "minVersionCode": 1,
+  "tag": "orbayu-android-v0.1.85-code85",
+  "asset": "Orbayu-Android.apk",
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.85-code85/Orbayu-Android.apk",
+  "sha256": "c8ff96266b6ed5758642fa068bafdbbcd85bc3f5e991be620a76844014af564b",
+  "manifestSignature": "wjvYBokJSZKg0zUWJApLG3EGvjsdtIGeeVZnTw3FrUthp0afBATvbG77X+jBH3MLCTR6r1Te9IFymVmgu8jaBBu9OUkQ040JEDT0SsLHiJgMWawMEPbWOsa4eEiuJ8MTwMalT9/uS0tbDQThDkp2VBdOX5EZBhUSsxxZ3SQpok9d1ccjinsUV2SWMinmnVrfvwYBFreJpDemjmor+ejR2kLAc9c0bl9ab1gBfHy8sLNJLaT5Nbnxf7bCzqv2j06X9KkmDogkUCXhiTRG5gdWfbducDEvjC2I087lFMbKXzaUjoBs7U2L/0yyY0P/YVDfT1BjNfVMtmPJ89PhQEEkIw=="
+}
