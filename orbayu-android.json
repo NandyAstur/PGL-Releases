@@ -3,12 +3,12 @@
   "platform": "android",
   "channel": "orbayu-stable",
   "published": true,
-  "versionName": "0.1.172",
-  "versionCode": 172,
+  "versionName": "0.1.173",
+  "versionCode": 173,
   "minVersionCode": 1,
-  "tag": "orbayu-android-v0.1.172-code172",
+  "tag": "orbayu-android-v0.1.173-code173",
   "asset": "Orbayu-Android.apk",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.172-code172/Orbayu-Android.apk",
-  "sha256": "ae99d08ee01ef62b7b5d7c7cf07e9b1398abccacacc0987d5c2247e41a3fb5fa",
-  "manifestSignature": "aO2RVtRYw9rH+XpNlJDy/M/wNOhN/6sJrw8Hgt6+iWT0HjjUwUwSBSDMt97fkG85CDESJhHMbN+BNowfevaYV9nTPyJHdfEHLQZ7tChhI6eD+1tt0Xh+cUZg5rk75fCcVbprVgbm6SmwOPm76RCxjo6bCfyp3iI+1sewvgDBy4SIIV345rfEetT5Dfj6tFC0vev3qae1UNA1Cp5aErYOZQaYyMB65CWkJ57zOLCAxcvjERj0g5yOolKjVOe/cVtuk6oGZp12n7tU04/FcM7tES3tnt9mNjSq2lTCnaM0xg5FIPBwhiY49GtiPvGfZQXFyjZsfKBuKD8u2GkY9rJjNg=="
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.1.173-code173/Orbayu-Android.apk",
+  "sha256": "725f52cde9bd2293f3bb9cb3a0a0d92ca5df2b2741f0145f7ad96b6719395022",
+  "manifestSignature": "f3eVWh85+1RnN4oyuUvXfUZdlp65RxAGC8pmnarcp4gwdUYbK2WzUYL2jvto6ICE1yLXLvSqkEvV0vWTea0WJ4za2XD3W904kvuphfjnHN8eun9cywHfN35BEoFzPV7bzTPA5FNvPF/DDCUxtetPYCQ4I0Y+u9kkXrCzDWhNaow6Nnj7Wj73sZZ/p22ShQFf81apo0Ro4P+8vZkFNDb2V/w94zuI+lOwQzM1GTbzEwEkm1yUaYFwdC9A5GM8lArfESNZQxd4r1MUK4P4dtuHD+fCliitZSXDwMO8njhgqauzDT4p1pyHHZeGXhRQceyz3AcHA08O/HnTMk2/RiQ8kg=="
 }
