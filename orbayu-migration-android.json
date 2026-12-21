@@ -6,10 +6,10 @@
   "published": true,
   "versionName": "0.3.4",
   "versionCode": 304,
-  "minVersionCode": 303,
+  "minVersionCode": 301,
   "tag": "orbayu-android-v0.3.4-code304",
   "asset": "Orbayu-Android.apk",
   "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.3.4-code304/Orbayu-Android.apk",
   "sha256": "db90be50275c9471c4f4e7543b78d9307dadf7a26b15a1ab1c83d9c3ae15f6e1",
-  "manifestSignature": "EKrGofLYkbbrfk5CC+jdjiS3e4AakjEB+cchJp+6OnMJbLfj0g/LuZ519GAGgac68RmyXV/JRSoc4kuuqMxqxHFrr2Wu7dH6JrRD9vk3GRiB2agjX7LUfn8EBsR4fqDaepQ3dxJotxLM/A/xGzc90XAVfC5hftPbIVdUnxovLW3CWBN3vraJEHoZSU+2ddofDim/s+oS7Oybio5dbOMQ4vRadlMCNwncNQ8F2PKwivXOkD++XeB9a9lN2CSQr16Mfk3a1IDD3HGX09hbvBj2f0QAInzy/lnFegZzi+rLgOUmYPrCQ28M/gN/nWpmJVC96cHwAqYf9Jro8vx+kCHoyQ=="
+  "manifestSignature": "kIE67AmBYNt2QAUajwTM6Q0oAPNMqoaJc++Kveg1TMoNUBYiFq676q0gp8D4f7RYN/s8UkX/n6x7LVeoHNGDIS97DprXxbVje2h6z80EzbTfrukoqqgGZAcvEFySAqNrSe4O9k+jhky1esht5eYYJrv4PkWYcv0Ia93tqzeAifQyRs61G2ThiCCl/ZpX5gC8ttrgiZYWH9SpgpKP73IhQ0UEFbvCTtsnt6WArtleSAKD9RtDwkpfx6Ui6tNiI5GcSkKl/JBrouU6MCB2G4BjsFnBr5Vss3JNbr6SG4h6KLen/HDqbHJxEx67HGkKAXB+fuwqJXBvpWeWQB1tM/TBvg=="
 }
