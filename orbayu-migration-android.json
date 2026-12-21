@@ -4,12 +4,12 @@
   "packageName": "com.nandyastur.orbayu",
   "channel": "orbayu-migration",
   "published": true,
-  "versionName": "0.3.5",
-  "versionCode": 305,
-  "minVersionCode": 304,
-  "tag": "orbayu-android-v0.3.5-code305",
+  "versionName": "0.3.6",
+  "versionCode": 306,
+  "minVersionCode": 305,
+  "tag": "orbayu-android-v0.3.6-code306",
   "asset": "Orbayu-Android.apk",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.3.5-code305/Orbayu-Android.apk",
-  "sha256": "e42b9d040299b35f678cda89622eca12c799d2f5505d86a12a7a7a6ef96e8c85",
-  "manifestSignature": "FEwHKwAz+L/4d457EY/AvB7L95s4OQPOYuHRt+VI5OQQOjEkylSZRtLuq7e2QzcMN+NF560THt55eSE+Gy/RekAsleRi1oNGPnaI7Hxp1xV/jqWpxVdBuluhn9QmNCLBY3yrX3I5+SMGpOlVmKYUGFVzFgOUz/E/8sK9MawdRcOOJQ3CqO8zr8yQ15rXmLuuvG6yeCngKK7lmSAWnJ9r2gnwbjmEl+2yW6GZ88AP0/oQcJvFi6pvv3Wy3x0e3YugecblYJGoIVOb6FxvHgokRd8DX/Q1UbyxCanV6jnz+wcZ8RlNRfp484vuMdCXeqQvyeET7hvmBYnhjvbLHgPlIw=="
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.3.6-code306/Orbayu-Android.apk",
+  "sha256": "901b63fceea05c1a69ec547beaa20bddd3ad454d810d98597b14408e286878a6",
+  "manifestSignature": "2vQiQnEKLZ/I9+YLTR814HbeGUei6eBAP47s5axBJ4yPM1cTzy06Pr4mipqtvHanqNhKlH5iAu00nZLrli7B+RwIP1K+ZsDD7MfFW16H6FYudTxdsMESSp9r5VJY6+jnSHRd/TmctP43VHqyaKuRmbrK+CcmgHPbp8/XPvePMIxW5y9ZVzLOfPMUbnYjkZbOReg2X837xSKNceXtGFjRlESi5ZVzZC+LGWwbSHIBANXxITmXJM8OoULKlkpxUTErVgsYsOtGtU+lFsN29KvkLLkmeAJFFL3aYOmHLS0LfselQFDb3hUTnRln8KUkSO/O0hcrtfkrrXIAwIbz2y8b1Q=="
 }
