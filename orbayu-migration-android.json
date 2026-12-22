@@ -6,10 +6,10 @@
   "published": true,
   "versionName": "0.3.19",
   "versionCode": 319,
-  "minVersionCode": 316,
+  "minVersionCode": 309,
   "tag": "orbayu-android-v0.3.19-code319",
   "asset": "Orbayu-Android.apk",
   "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/orbayu-android-v0.3.19-code319/Orbayu-Android.apk",
   "sha256": "ed895ef63eb8c9bf4ae4e3d05f94f4c59b8ff0704420118cae5d651a312ea501",
-  "manifestSignature": "ZwRnt8dp0D65LhYW14Tje9DAO3d6IxBvYjDtf3/qHb8NcvybdMVAbZaKSxM5B/NnJYy+BE8qVmwJ5AjnoKUykQ6IRh7ofhy/4wMfvppTDa4eSFfuma1hZ33+s1Vhgm16ixwSxOyDhgUUkcsdE3FEEBNJoIAlZLigOmpiZ0nmjJP/7TahfybDaYN/UZQ9cv3+Be77Zu21C7T6fMpAvU5ea8j6qtGqFsLZC3bi7+jbnT3q44xGPF8y7+KXBAWZZ7Hy66hUv7yXk8UaLoVRBYau+dD7jvK3wHpH4A+8ryxlS9CF+AysL8Xd/lb09ThYEGCTlnt0bFP61TcUdeqiRKqejg=="
+  "manifestSignature": "PaO8fenZ5e9A61sAOGWhwFF/KfOoDEegZRE0eSU2QWXnU+74sLvVcgv3Cp0ZCxKPdok9cGyqpZ6eWus9Bq+syV+hPUmFhfyiLO/Znt+rQqdm7eSF++WEAZRMdfOTEkpWctbs78hhRX2NShihfYxwUjdQTIsQrlaJQN+rkEuA2kIBpIOcFHJFJ2Dcd9N8Gek/f36I0Amyqz6OP/7uVwPcqSyjrAbGoCPJgyD/Ia4z3rHCer4oUtUdj7TqEYu3PB5c/fh3vIGJfXQqmeaQ67r0GdkMNaMBPKiwamGU2+x43njNHpTi4AShfLa9BBU2DPxQJzyTh5omhq1KJVF/OhxcpQ=="
 }
