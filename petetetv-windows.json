@@ -4,19 +4,18 @@
   "channel": "stable",
   "published": true,
   "version": "0.1.0",
-  "build": 265,
-  "tag": "v0.1.0-c265",
+  "build": 266,
+  "tag": "v0.1.0-c266",
   "asset": "Petete-TV-Windows-Setup.exe",
   "sha256Asset": "Petete-TV-Windows-Setup.exe.sha256",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c265/Petete-TV-Windows-Setup.exe",
-  "sha256Url": "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c265/Petete-TV-Windows-Setup.exe.sha256",
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c266/Petete-TV-Windows-Setup.exe",
+  "sha256Url": "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c266/Petete-TV-Windows-Setup.exe.sha256",
   "productId": "petete-tv-windows",
   "appId": "{A50B5E55-3AF0-4C7E-8F02-0A7E7E010100}",
-  "payloadSha256": "B0056563D087BD6A94643F6D655D8845A4D8EEBB87FE6CB68E2E89260314F985",
-  "publishedUtc": "2026-12-24T20:09:32.763Z",
-  "expiresUtc": "2026-12-31T20:09:32.763Z",
+  "payloadSha256": "1A1B11371D8657B691FB4E2893B6BFF2CFE117BDB3C2DBA3206BEE55C819171A",
+  "publishedUtc": "2026-12-25T23:47:50.399Z",
+  "expiresUtc": "2027-01-01T23:47:50.399Z",
   "signatureAlgorithm": "RSA-SHA256",
-  "signature": "mvSqaQoY5I6f9TBRa1kFwZ+r4+N+qO0vY0yPkwwKRz40yzIZOWzqLjt/OdbpzQnoRXLlovybWnax96XI4lava0MIocFb7Q17asEcud5AoNsTBgUL22bJnwBJN0UT6JFluxznT416a//JLc3KWG2NyesQU6JyJ5wQ9K6/Sl79AnIn93yYZsucrK0DgUYObBXKUZtIpu09wFVC09yDMDzzPT/UdIfm0Va4BtU016EvfXngFqFW4ng9ZhFRQu358MK+eU4Y62hLoiYBaItZbO5bgKGGuMGMLbgKy+TAcd/9cmpA+/PP7wgDSnc+itKgcDD6LOBzQSrGiwYKTduH65cT99GD2HBRT3gdHOxDkoKrpCfVohFCaq1sKERrtf3SqQdadebLUN85HnJuazBYZNGGM0be+0p7o9zIYUlVjN6k3/G4Jg+uz+sqo2n2gvfA/KlkKeYQD7sm9D2fujLrj8ZnoxUEXRbJRURUiFPnE3r8b3JCEEPYpbslhN5cA4c/HQOQ",
-  "releaseNotes": "Petete TV Windows c265."
+  "signature": "oVKGW3D2sEwDY5U9LktJrXTBm/QgseERQfV79SaBi5D2Wea3E+ZHNowfy2uE69vQy0yWxvkq76GVUhcPVx9vp+be0jEJQVboDZb1lNBa8kGyeloXubXg3uEYttODoyLStjunbBaWXahamEIYDlJsMSbc4bTh3V9NcPtbtl2xtgkLR9gWBuQrAVyU5mmDAtddTrydmB0uKDBVvGwvQZWK8DbcN6sTTEu07kokOD805hp+fiU4bUBiRvgz7t7TSrxPrqD+RXInENkTx08Moi6wc2wuSTfW9zRVRh6qmsWRYMOyTgh4vY6SsNIAlNn5jnjfwuplP7NGuLJ4AufJxZEjaOPIwPk/lJ8uUvzvWL3HcGP7f7LdcWO9P7ss6W3uL0PZicV8Ug5+3hIW1LoUfqzHTjxuZxe3wRTxK7PxabLNnfHswChruXzJHroNGiYup5MPOL9LRH0OCjWRd/9uFad896QPNOlEcLj/IdT5bZzWWUdyLZ5qLAj+zGhEOdHvRFPF",
+  "releaseNotes": "Petete TV Windows c266: Terra Mater WILD vía Rakuten TV oficial."
 }
-
