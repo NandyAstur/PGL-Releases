@@ -1,14 +1,22 @@
-﻿{
-    "schemaVersion":  1,
-    "platform":  "windows",
-    "channel":  "stable",
-    "published":  true,
-    "version":  "0.1.0",
-    "build":  248,
-    "tag":  "v0.1.0-c248",
-    "asset":  "Petete-TV-Windows-Setup.exe",
-    "sha256Asset":  "Petete-TV-Windows-Setup.exe.sha256",
-    "downloadUrl":  "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c248/Petete-TV-Windows-Setup.exe",
-    "sha256Url":  "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c248/Petete-TV-Windows-Setup.exe.sha256",
-    "releaseNotes":  "Petete TV 0.1.0 c248 para Windows."
+{
+  "schemaVersion": 1,
+  "platform": "windows",
+  "channel": "stable",
+  "published": true,
+  "version": "0.1.0",
+  "build": 265,
+  "tag": "v0.1.0-c265",
+  "asset": "Petete-TV-Windows-Setup.exe",
+  "sha256Asset": "Petete-TV-Windows-Setup.exe.sha256",
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c265/Petete-TV-Windows-Setup.exe",
+  "sha256Url": "https://github.com/NandyAstur/PGL-Releases/releases/download/v0.1.0-c265/Petete-TV-Windows-Setup.exe.sha256",
+  "productId": "petete-tv-windows",
+  "appId": "{A50B5E55-3AF0-4C7E-8F02-0A7E7E010100}",
+  "payloadSha256": "B0056563D087BD6A94643F6D655D8845A4D8EEBB87FE6CB68E2E89260314F985",
+  "publishedUtc": "2026-12-24T20:09:32.763Z",
+  "expiresUtc": "2026-12-31T20:09:32.763Z",
+  "signatureAlgorithm": "RSA-SHA256",
+  "signature": "mvSqaQoY5I6f9TBRa1kFwZ+r4+N+qO0vY0yPkwwKRz40yzIZOWzqLjt/OdbpzQnoRXLlovybWnax96XI4lava0MIocFb7Q17asEcud5AoNsTBgUL22bJnwBJN0UT6JFluxznT416a//JLc3KWG2NyesQU6JyJ5wQ9K6/Sl79AnIn93yYZsucrK0DgUYObBXKUZtIpu09wFVC09yDMDzzPT/UdIfm0Va4BtU016EvfXngFqFW4ng9ZhFRQu358MK+eU4Y62hLoiYBaItZbO5bgKGGuMGMLbgKy+TAcd/9cmpA+/PP7wgDSnc+itKgcDD6LOBzQSrGiwYKTduH65cT99GD2HBRT3gdHOxDkoKrpCfVohFCaq1sKERrtf3SqQdadebLUN85HnJuazBYZNGGM0be+0p7o9zIYUlVjN6k3/G4Jg+uz+sqo2n2gvfA/KlkKeYQD7sm9D2fujLrj8ZnoxUEXRbJRURUiFPnE3r8b3JCEEPYpbslhN5cA4c/HQOQ",
+  "releaseNotes": "Petete TV Windows c265."
 }
+
