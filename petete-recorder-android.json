@@ -3,10 +3,10 @@
   "platform": "android",
   "channel": "stable",
   "published": true,
-  "versionName": "1.13.22",
-  "versionCode": 11322,
-  "tag": "petete-recorder-android-v1.13.22-code11322",
+  "versionName": "1.13.23",
+  "versionCode": 11323,
+  "tag": "petete-recorder-android-v1.13.23-code11323",
   "asset": "PeteteRecorder-Android.apk",
-  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/petete-recorder-android-v1.13.22-code11322/PeteteRecorder-Android.apk",
-  "sha256": "b5caf97931fc7fc585f02cff85111ec1538f0094ebe4ae3dcbb4462b31b3f8e3"
+  "downloadUrl": "https://github.com/NandyAstur/PGL-Releases/releases/download/petete-recorder-android-v1.13.23-code11323/PeteteRecorder-Android.apk",
+  "sha256": "8f4682853b37e78e1b7ffebc65e3c53e29d64b0e39c7888f41ac6762e17ca9e2"
 }
